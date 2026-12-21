@@ -17,7 +17,7 @@ builds of it, and publishes ready-to-use portable ZIP packages on the
 |---|---|---|
 | `python-3.12.15-windows-x64.zip` | x64 (Intel/AMD 64-bit) | Native. Also runs on Windows on ARM via emulation. |
 | `python-3.12.15-windows-x86.zip` | x86, x64, ARM64 | 32-bit build; runs everywhere via native/emulated 32-bit support. |
-| `python-3.12.15-windows-arm64.zip` | ARM64 (Snapdragon etc.) | Native ARM64. *Requires the ARM64 cross-compiler to build — see [ARM64 note](#arm64-note).* |
+| *(no ARM64 ZIP published)* | ARM64 (Snapdragon etc.) | Native ARM64 builds are **not published** — build one from this source; *requires the ARM64 cross-compiler — see [ARM64 note](#arm64-note).* |
 
 ### Using a package
 
