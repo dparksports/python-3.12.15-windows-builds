@@ -174,3 +174,9 @@ Python is Copyright © 2001-2026 Python Software Foundation and is distributed
 under the [PSF License](LICENSE) (see also `Misc/` for third-party notices,
 including the licenses of the bundled OpenSSL, Tcl/Tk, SQLite, libffi, bzip2,
 zlib and xz components).
+
+---
+
+Copyright © 2026 Dan Park.
+Released under the [Apache License 2.0](LICENSE).
+Made with ❤️ in California.
